@@ -25,5 +25,7 @@
 
 * [ ] 6차 모임
 > * *일시* : 11월 23일 목요일 오후 10시 30분
-> * *범위* : 6.7-11 new Function 문법, setTimeout과 setInterval을 이용한 호출 스케줄링, call/apply와 데코레이터, 포워딩, 함수 바인딩, 화살표 함수 다시 살펴보기, 7.1-2 프로퍼티 플래그와 설명자, 프로퍼티 getter와 setter
+> * *범위* : 
+> * * 6.7-11 new Function 문법, setTimeout과 setInterval을 이용한 호출 스케줄링, call/apply와 데코레이터, 포워딩, 함수 바인딩, 화살표 함수 다시 살펴보기,
+> * * 7.1-2 프로퍼티 플래그와 설명자, 프로퍼티 getter와 setter
 > * *멤버* : 이동호, 전진승, 정민지, 조지현
